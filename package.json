@@ -1,0 +1,36 @@
+{
+  "name": "agent-web-toolkit",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Zero-dependency MCP server + JavaScript/Python SDKs giving AI agents (Claude, Cursor, LangGraph, CrewAI) 7 high-signal web, SEC EDGAR, CVE security & DNS/DMARC/RDAP tools.",
+  "main": "sdk/js/index.mjs",
+  "types": "sdk/js/index.d.ts",
+  "bin": {
+    "agent-web-mcp": "./mcp-server/index.mjs"
+  },
+  "scripts": {
+    "mcp": "node mcp-server/index.mjs",
+    "test": "node test/mcp.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "ai-agents",
+    "claude",
+    "cursor",
+    "sec-edgar",
+    "osv",
+    "cve",
+    "dmarc",
+    "rdap",
+    "web-to-markdown",
+    "apify",
+    "rapidapi"
+  ],
+  "author": "arphyiii",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
