@@ -6,6 +6,8 @@
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](#)
 [![Node 18+](https://img.shields.io/badge/node-%3E%3D18-brightgreen.svg)](#)
 [![Python 3.9+](https://img.shields.io/badge/python-%3E%3D3.9-blue.svg)](#)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-arphyiii-hub-agent-web-toolkit-158a0845/badge.svg)](https://www.tensorblock.co/mcp/servers/github-arphyiii-hub-agent-web-toolkit-158a0845)
+
 
 Give **Claude Desktop, Cursor, Windsurf, LangGraph, CrewAI, and custom AI agents** 7 high-signal, zero-bloat web intelligence tools via a single **zero-dependency Model Context Protocol (MCP) server** + **JavaScript & Python SDKs**.
 
