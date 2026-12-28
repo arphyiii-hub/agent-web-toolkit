@@ -2,6 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![MCP Compatible](https://img.shields.io/badge/MCP-2024--11--05-purple.svg)](#quick-setup-claude-desktop--cursor--windsurf)
+[![Glama MCP Server](https://glama.ai/mcp/servers/arphyiii-hub/agent-web-toolkit/badges/score.svg)](https://glama.ai/mcp/servers/arphyiii-hub/agent-web-toolkit)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](#)
 [![Node 18+](https://img.shields.io/badge/node-%3E%3D18-brightgreen.svg)](#)
 [![Python 3.9+](https://img.shields.io/badge/python-%3E%3D3.9-blue.svg)](#)
@@ -141,6 +142,12 @@ for f in filings["filings"]:
 ```bash
 npm test
 ```
+
+## Glama MCP Directory
+
+Explore `agent-web-toolkit` on [Glama MCP Servers](https://glama.ai/mcp/servers/arphyiii-hub/agent-web-toolkit) to:
+- Browse the server's 7 tools and check its quality score
+- Test the server online using [MCP Inspector](https://glama.ai/mcp/inspector)
 
 ## License
 
