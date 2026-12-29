@@ -1,6 +1,7 @@
 # Agent Web Toolkit — Zero-Dependency MCP Server & SDKs for AI Agents
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/arphyiii-hub/agent-web-toolkit)
 [![MCP Compatible](https://img.shields.io/badge/MCP-2024--11--05-purple.svg)](#quick-setup-claude-desktop--cursor--windsurf)
 [![Glama MCP Server](https://glama.ai/mcp/servers/arphyiii-hub/agent-web-toolkit/badges/score.svg)](https://glama.ai/mcp/servers/arphyiii-hub/agent-web-toolkit)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](#)
